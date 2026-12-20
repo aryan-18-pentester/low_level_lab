@@ -29,7 +29,6 @@ int main(int argc, char *argv[])
 	if ((sockfd = socket(PF_INET, SOCK_STREAM, 0)) == -1)
 		fatal("in socket");
 
-
 	address = (struct in_addr *) (host_info->h_addr);
 	target_addr.sin_family = AF_INET;
 	target_addr.sin_port = htons(80);
